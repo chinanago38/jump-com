@@ -1,0 +1,1636 @@
+{
+ "season": 2027,
+ "races": [
+  {
+   "raceid": "7794",
+   "event": "63024",
+   "date": "2026-11-20",
+   "time": "16:00",
+   "tz": "Europe/Oslo",
+   "kind": "Team Large Hill",
+   "gender": "A",
+   "results": true,
+   "cancelled": false,
+   "place": "Lillehammer",
+   "nation": "NOR",
+   "cat": "WC",
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "",
+      "nation": "NOR",
+      "total": "1012.4"
+     },
+     {
+      "rank": 2,
+      "name": "",
+      "nation": "JPN",
+      "total": "951.3"
+     },
+     {
+      "rank": 3,
+      "name": "",
+      "nation": "AUT",
+      "total": "893.5"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 2,
+      "name": "",
+      "nation": "JPN",
+      "total": "951.3"
+     }
+    ],
+    "n": 12
+   }
+  },
+  {
+   "raceid": "7799",
+   "event": "63024",
+   "date": "2026-11-21",
+   "time": "14:35",
+   "tz": "Europe/Oslo",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": true,
+   "cancelled": false,
+   "place": "Lillehammer",
+   "nation": "NOR",
+   "cat": "WC",
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "KVANDAL Eirin Maria",
+      "nation": "NOR",
+      "total": "281.5"
+     },
+     {
+      "rank": 2,
+      "name": "MIDTSKOGEN Ingvild Synnoeve",
+      "nation": "NOR",
+      "total": "263.8"
+     },
+     {
+      "rank": 3,
+      "name": "HANSEN Gyda Westvold",
+      "nation": "NOR",
+      "total": "263.1"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 9,
+      "name": "MARUYAMA Nozomi",
+      "nation": "JPN",
+      "total": "216.8"
+     },
+     {
+      "rank": 11,
+      "name": "MIYAJIMA Ringo",
+      "nation": "JPN",
+      "total": "215.8"
+     },
+     {
+      "rank": 14,
+      "name": "SETO Yuka",
+      "nation": "JPN",
+      "total": "199.5"
+     },
+     {
+      "rank": 19,
+      "name": "ITO Yuki",
+      "nation": "JPN",
+      "total": "195.1"
+     },
+     {
+      "rank": 35,
+      "name": "TAKANASHI Sara",
+      "nation": "JPN",
+      "total": "80.9"
+     }
+    ],
+    "n": 40
+   }
+  },
+  {
+   "raceid": "7795",
+   "event": "63024",
+   "date": "2026-11-21",
+   "time": "16:50",
+   "tz": "Europe/Oslo",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": true,
+   "cancelled": false,
+   "place": "Lillehammer",
+   "nation": "NOR",
+   "cat": "WC",
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "EMBACHER Stephan",
+      "nation": "AUT",
+      "total": "278.0"
+     },
+     {
+      "rank": 2,
+      "name": "GRANERUD Halvor Egner",
+      "nation": "NOR",
+      "total": "265.9"
+     },
+     {
+      "rank": 3,
+      "name": "ZIMMERMANN Raffael",
+      "nation": "AUT",
+      "total": "259.6"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 8,
+      "name": "KOBAYASHI Ryoyu",
+      "nation": "JPN",
+      "total": "244.2"
+     },
+     {
+      "rank": 11,
+      "name": "NAKAMURA Naoki",
+      "nation": "JPN",
+      "total": "234.7"
+     },
+     {
+      "rank": 23,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "205.2"
+     },
+     {
+      "rank": 37,
+      "name": "NIKAIDO Ren",
+      "nation": "JPN",
+      "total": "85.4"
+     }
+    ],
+    "n": 50
+   }
+  },
+  {
+   "raceid": "7800",
+   "event": "63024",
+   "date": "2026-11-22",
+   "time": "12:00",
+   "tz": "Europe/Oslo",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": true,
+   "cancelled": false,
+   "place": "Lillehammer",
+   "nation": "NOR",
+   "cat": "WC",
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "STROEM Anna Odine",
+      "nation": "NOR",
+      "total": "251.3"
+     },
+     {
+      "rank": 2,
+      "name": "KVANDAL Eirin Maria",
+      "nation": "NOR",
+      "total": "240.4"
+     },
+     {
+      "rank": 3,
+      "name": "HANSEN Gyda Westvold",
+      "nation": "NOR",
+      "total": "239.1"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 4,
+      "name": "MARUYAMA Nozomi",
+      "nation": "JPN",
+      "total": "230.4"
+     },
+     {
+      "rank": 8,
+      "name": "ITO Yuki",
+      "nation": "JPN",
+      "total": "225.9"
+     },
+     {
+      "rank": 23,
+      "name": "SETO Yuka",
+      "nation": "JPN",
+      "total": "182.7"
+     },
+     {
+      "rank": 24,
+      "name": "MIYAJIMA Ringo",
+      "nation": "JPN",
+      "total": "182.5"
+     },
+     {
+      "rank": 31,
+      "name": "TAKANASHI Sara",
+      "nation": "JPN",
+      "total": "84.7"
+     }
+    ],
+    "n": 40
+   }
+  },
+  {
+   "raceid": "7797",
+   "event": "63024",
+   "date": "2026-11-22",
+   "time": "16:00",
+   "tz": "Europe/Oslo",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": true,
+   "cancelled": false,
+   "place": "Lillehammer",
+   "nation": "NOR",
+   "cat": "WC",
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "SUNDAL Kristoffer Eriksen",
+      "nation": "NOR",
+      "total": "304.0"
+     },
+     {
+      "rank": 2,
+      "name": "ZIMMERMANN Raffael",
+      "nation": "AUT",
+      "total": "303.8"
+     },
+     {
+      "rank": 3,
+      "name": "LANGMO Isak Andreas",
+      "nation": "NOR",
+      "total": "299.2"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 13,
+      "name": "KOBAYASHI Ryoyu",
+      "nation": "JPN",
+      "total": "268.0"
+     },
+     {
+      "rank": 15,
+      "name": "NAKAMURA Naoki",
+      "nation": "JPN",
+      "total": "264.3"
+     },
+     {
+      "rank": 19,
+      "name": "NIKAIDO Ren",
+      "nation": "JPN",
+      "total": "261.4"
+     },
+     {
+      "rank": 32,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "118.8"
+     }
+    ],
+    "n": 50
+   }
+  },
+  {
+   "raceid": "7802",
+   "event": "63025",
+   "date": "2026-11-28",
+   "time": "17:30",
+   "tz": "Europe/Helsinki",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": true,
+   "cancelled": false,
+   "place": "Ruka",
+   "nation": "FIN",
+   "cat": "WC",
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "KESSELI Juri",
+      "nation": "SUI",
+      "total": "2005"
+     },
+     {
+      "rank": 2,
+      "name": "VAGUL Kaimar",
+      "nation": "EST",
+      "total": "2007"
+     },
+     {
+      "rank": 3,
+      "name": "PALOSAARI Vilho",
+      "nation": "FIN",
+      "total": "2004"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 7,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "1995"
+     },
+     {
+      "rank": 22,
+      "name": "NAKAMURA Naoki",
+      "nation": "JPN",
+      "total": "1996"
+     },
+     {
+      "rank": 33,
+      "name": "NIKAIDO Ren",
+      "nation": "JPN",
+      "total": "2001"
+     },
+     {
+      "rank": 38,
+      "name": "KOBAYASHI Ryoyu",
+      "nation": "JPN",
+      "total": "1996"
+     }
+    ],
+    "n": 50
+   }
+  },
+  {
+   "raceid": "7803",
+   "event": "63025",
+   "date": "2026-11-29",
+   "time": "15:20",
+   "tz": "Europe/Helsinki",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Ruka",
+   "nation": "FIN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7819",
+   "event": "63029",
+   "date": "2026-11-28",
+   "time": "13:30",
+   "tz": "Europe/Vienna",
+   "kind": "Individual Normal Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Hinzenbach",
+   "nation": "AUT",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7820",
+   "event": "63029",
+   "date": "2026-11-29",
+   "time": "10:15",
+   "tz": "Europe/Vienna",
+   "kind": "Individual Normal Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Hinzenbach",
+   "nation": "AUT",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7822",
+   "event": "63026",
+   "date": "2026-12-04",
+   "time": "",
+   "tz": "Europe/Warsaw",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Wisla",
+   "nation": "POL",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7805",
+   "event": "63026",
+   "date": "2026-12-05",
+   "time": "",
+   "tz": "Europe/Warsaw",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Wisla",
+   "nation": "POL",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7823",
+   "event": "63026",
+   "date": "2026-12-05",
+   "time": "",
+   "tz": "Europe/Warsaw",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Wisla",
+   "nation": "POL",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7806",
+   "event": "63026",
+   "date": "2026-12-06",
+   "time": "",
+   "tz": "Europe/Warsaw",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Wisla",
+   "nation": "POL",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7808",
+   "event": "63027",
+   "date": "2026-12-11",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Team Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Titisee-Neustadt",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7810",
+   "event": "63027",
+   "date": "2026-12-12",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Titisee-Neustadt",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7825",
+   "event": "63027",
+   "date": "2026-12-12",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Titisee-Neustadt",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7811",
+   "event": "63027",
+   "date": "2026-12-13",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Titisee-Neustadt",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7826",
+   "event": "63027",
+   "date": "2026-12-13",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Titisee-Neustadt",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7815",
+   "event": "63028",
+   "date": "2026-12-19",
+   "time": "",
+   "tz": "Europe/Zurich",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Engelberg",
+   "nation": "SUI",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7814",
+   "event": "63028",
+   "date": "2026-12-19",
+   "time": "",
+   "tz": "Europe/Zurich",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Engelberg",
+   "nation": "SUI",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7816",
+   "event": "63028",
+   "date": "2026-12-20",
+   "time": "",
+   "tz": "Europe/Zurich",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Engelberg",
+   "nation": "SUI",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7817",
+   "event": "63028",
+   "date": "2026-12-20",
+   "time": "",
+   "tz": "Europe/Zurich",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Engelberg",
+   "nation": "SUI",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7829",
+   "event": "63030",
+   "date": "2026-12-28",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Oberstdorf",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7830",
+   "event": "63030",
+   "date": "2026-12-29",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Oberstdorf",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7913",
+   "event": "63102",
+   "date": "2026-12-29",
+   "time": "",
+   "tz": "Europe/Amsterdam",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "FIS Four Hills Tournament",
+   "nation": "FIS",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7914",
+   "event": "63102",
+   "date": "2026-12-29",
+   "time": "",
+   "tz": "Europe/Amsterdam",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "FIS Four Hills Tournament",
+   "nation": "FIS",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7833",
+   "event": "63031",
+   "date": "2026-12-31",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Garmisch-Partenkirchen",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7835",
+   "event": "63031",
+   "date": "2027-01-01",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Garmisch-Partenkirchen",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7838",
+   "event": "63032",
+   "date": "2027-01-02",
+   "time": "",
+   "tz": "Europe/Vienna",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Innsbruck",
+   "nation": "AUT",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7839",
+   "event": "63032",
+   "date": "2027-01-03",
+   "time": "",
+   "tz": "Europe/Vienna",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Innsbruck",
+   "nation": "AUT",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7842",
+   "event": "63033",
+   "date": "2027-01-05",
+   "time": "",
+   "tz": "Europe/Vienna",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Bischofshofen",
+   "nation": "AUT",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7843",
+   "event": "63033",
+   "date": "2027-01-06",
+   "time": "",
+   "tz": "Europe/Vienna",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Bischofshofen",
+   "nation": "AUT",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7845",
+   "event": "63034",
+   "date": "2027-01-09",
+   "time": "",
+   "tz": "Europe/Ljubljana",
+   "kind": "Individual Normal Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Ljubno",
+   "nation": "SLO",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7847",
+   "event": "63034",
+   "date": "2027-01-10",
+   "time": "",
+   "tz": "Europe/Ljubljana",
+   "kind": "Individual Normal Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Ljubno",
+   "nation": "SLO",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7849",
+   "event": "63035",
+   "date": "2027-01-15",
+   "time": "",
+   "tz": "Asia/Shanghai",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Zhangjiakou",
+   "nation": "CHN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7851",
+   "event": "63035",
+   "date": "2027-01-16",
+   "time": "",
+   "tz": "Asia/Shanghai",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Zhangjiakou",
+   "nation": "CHN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7855",
+   "event": "63037",
+   "date": "2027-01-16",
+   "time": "",
+   "tz": "Europe/Warsaw",
+   "kind": "Team Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Zakopane",
+   "nation": "POL",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7857",
+   "event": "63037",
+   "date": "2027-01-17",
+   "time": "",
+   "tz": "Europe/Warsaw",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Zakopane",
+   "nation": "POL",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7853",
+   "event": "63036",
+   "date": "2027-01-19",
+   "time": "",
+   "tz": "Asia/Tokyo",
+   "kind": "Individual Normal Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Zao",
+   "nation": "JPN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7854",
+   "event": "63036",
+   "date": "2027-01-20",
+   "time": "",
+   "tz": "Asia/Tokyo",
+   "kind": "Individual Normal Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Zao",
+   "nation": "JPN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7860",
+   "event": "63038",
+   "date": "2027-01-22",
+   "time": "",
+   "tz": "Asia/Tokyo",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Sapporo",
+   "nation": "JPN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7858",
+   "event": "63038",
+   "date": "2027-01-23",
+   "time": "",
+   "tz": "Asia/Tokyo",
+   "kind": "Team Large Hill",
+   "gender": "A",
+   "results": false,
+   "cancelled": false,
+   "place": "Sapporo",
+   "nation": "JPN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7862",
+   "event": "63038",
+   "date": "2027-01-23",
+   "time": "",
+   "tz": "Asia/Tokyo",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Sapporo",
+   "nation": "JPN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7863",
+   "event": "63038",
+   "date": "2027-01-24",
+   "time": "",
+   "tz": "Asia/Tokyo",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Sapporo",
+   "nation": "JPN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7864",
+   "event": "63039",
+   "date": "2027-01-29",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Team Large Hill",
+   "gender": "A",
+   "results": false,
+   "cancelled": false,
+   "place": "Willingen",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7868",
+   "event": "63039",
+   "date": "2027-01-30",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Willingen",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7867",
+   "event": "63039",
+   "date": "2027-01-30",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Willingen",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7870",
+   "event": "63039",
+   "date": "2027-01-31",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Willingen",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7869",
+   "event": "63039",
+   "date": "2027-01-31",
+   "time": "",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Willingen",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7873",
+   "event": "63040",
+   "date": "2027-02-05",
+   "time": "",
+   "tz": "America/New_York",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Lake Placid",
+   "nation": "USA",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7874",
+   "event": "63040",
+   "date": "2027-02-06",
+   "time": "",
+   "tz": "America/New_York",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Lake Placid",
+   "nation": "USA",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7876",
+   "event": "63040",
+   "date": "2027-02-07",
+   "time": "",
+   "tz": "America/New_York",
+   "kind": "Team Large Hill",
+   "gender": "A",
+   "results": false,
+   "cancelled": false,
+   "place": "Lake Placid",
+   "nation": "USA",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7878",
+   "event": "63041",
+   "date": "2027-02-11",
+   "time": "",
+   "tz": "Europe/Helsinki",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Lahti",
+   "nation": "FIN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7879",
+   "event": "63041",
+   "date": "2027-02-12",
+   "time": "",
+   "tz": "Europe/Helsinki",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Lahti",
+   "nation": "FIN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7881",
+   "event": "63041",
+   "date": "2027-02-13",
+   "time": "",
+   "tz": "Europe/Helsinki",
+   "kind": "Team Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Lahti",
+   "nation": "FIN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7882",
+   "event": "63041",
+   "date": "2027-02-14",
+   "time": "",
+   "tz": "Europe/Helsinki",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Lahti",
+   "nation": "FIN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7886",
+   "event": "63043",
+   "date": "2027-02-18",
+   "time": "",
+   "tz": "Europe/Oslo",
+   "kind": "Individual Flying Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Vikersund",
+   "nation": "NOR",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7888",
+   "event": "63043",
+   "date": "2027-02-20",
+   "time": "",
+   "tz": "Europe/Oslo",
+   "kind": "Individual Flying Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Vikersund",
+   "nation": "NOR",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7889",
+   "event": "63043",
+   "date": "2027-02-21",
+   "time": "",
+   "tz": "Europe/Oslo",
+   "kind": "Individual Flying Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Vikersund",
+   "nation": "NOR",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7884",
+   "event": "63042",
+   "date": "2027-02-20",
+   "time": "",
+   "tz": "Europe/Vienna",
+   "kind": "Individual Normal Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Villach",
+   "nation": "AUT",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7885",
+   "event": "63042",
+   "date": "2027-02-21",
+   "time": "",
+   "tz": "Europe/Vienna",
+   "kind": "Individual Normal Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Villach",
+   "nation": "AUT",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7893",
+   "event": "63044",
+   "date": "2027-03-13",
+   "time": "",
+   "tz": "Europe/Oslo",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Oslo",
+   "nation": "NOR",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7892",
+   "event": "63044",
+   "date": "2027-03-13",
+   "time": "",
+   "tz": "Europe/Oslo",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Oslo",
+   "nation": "NOR",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7895",
+   "event": "63044",
+   "date": "2027-03-14",
+   "time": "",
+   "tz": "Europe/Oslo",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Oslo",
+   "nation": "NOR",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7894",
+   "event": "63044",
+   "date": "2027-03-14",
+   "time": "",
+   "tz": "Europe/Oslo",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Oslo",
+   "nation": "NOR",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7897",
+   "event": "63045",
+   "date": "2027-03-19",
+   "time": "",
+   "tz": "Europe/Ljubljana",
+   "kind": "Individual Flying Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Planica",
+   "nation": "SLO",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7899",
+   "event": "63045",
+   "date": "2027-03-20",
+   "time": "",
+   "tz": "Europe/Ljubljana",
+   "kind": "Team Flying Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Planica",
+   "nation": "SLO",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7898",
+   "event": "63045",
+   "date": "2027-03-20",
+   "time": "",
+   "tz": "Europe/Ljubljana",
+   "kind": "Individual Flying Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Planica",
+   "nation": "SLO",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7900",
+   "event": "63045",
+   "date": "2027-03-21",
+   "time": "",
+   "tz": "Europe/Ljubljana",
+   "kind": "Individual Flying Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Planica",
+   "nation": "SLO",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "8038",
+   "event": "63108",
+   "date": "2027-02-25",
+   "time": "",
+   "tz": "Europe/Stockholm",
+   "kind": "Team Normal Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Falun",
+   "nation": "SWE",
+   "cat": "WSC",
+   "result": null
+  },
+  {
+   "raceid": "7920",
+   "event": "63108",
+   "date": "2027-02-26",
+   "time": "",
+   "tz": "Europe/Stockholm",
+   "kind": "Individual Normal Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Falun",
+   "nation": "SWE",
+   "cat": "WSC",
+   "result": null
+  },
+  {
+   "raceid": "7922",
+   "event": "63108",
+   "date": "2027-02-27",
+   "time": "",
+   "tz": "Europe/Stockholm",
+   "kind": "Team Normal Hill",
+   "gender": "A",
+   "results": false,
+   "cancelled": false,
+   "place": "Falun",
+   "nation": "SWE",
+   "cat": "WSC",
+   "result": null
+  },
+  {
+   "raceid": "7924",
+   "event": "63108",
+   "date": "2027-02-28",
+   "time": "",
+   "tz": "Europe/Stockholm",
+   "kind": "Individual Normal Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Falun",
+   "nation": "SWE",
+   "cat": "WSC",
+   "result": null
+  },
+  {
+   "raceid": "7926",
+   "event": "63108",
+   "date": "2027-03-04",
+   "time": "",
+   "tz": "Europe/Stockholm",
+   "kind": "Team Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Falun",
+   "nation": "SWE",
+   "cat": "WSC",
+   "result": null
+  },
+  {
+   "raceid": "7928",
+   "event": "63108",
+   "date": "2027-03-05",
+   "time": "",
+   "tz": "Europe/Stockholm",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Falun",
+   "nation": "SWE",
+   "cat": "WSC",
+   "result": null
+  },
+  {
+   "raceid": "7930",
+   "event": "63108",
+   "date": "2027-03-06",
+   "time": "",
+   "tz": "Europe/Stockholm",
+   "kind": "Individual Large Hill",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Falun",
+   "nation": "SWE",
+   "cat": "WSC",
+   "result": null
+  }
+ ],
+ "standings": {
+  "M": {
+   "top": [
+    {
+     "rank": 1,
+     "name": "EMBACHER Stephan",
+     "nation": "AUT",
+     "points": 145
+    },
+    {
+     "rank": 1,
+     "name": "SUNDAL Kristoffer Eriksen",
+     "nation": "NOR",
+     "points": 145
+    },
+    {
+     "rank": 3,
+     "name": "ZIMMERMANN Raffael",
+     "nation": "AUT",
+     "points": 140
+    },
+    {
+     "rank": 4,
+     "name": "GRANERUD Halvor Egner",
+     "nation": "NOR",
+     "points": 130
+    },
+    {
+     "rank": 5,
+     "name": "LANGMO Isak Andreas",
+     "nation": "NOR",
+     "points": 89
+    },
+    {
+     "rank": 6,
+     "name": "HOERL Jan",
+     "nation": "AUT",
+     "points": 80
+    },
+    {
+     "rank": 7,
+     "name": "TSCHOFENIG Daniel",
+     "nation": "AUT",
+     "points": 74
+    },
+    {
+     "rank": 8,
+     "name": "KOBAYASHI Ryoyu",
+     "nation": "JPN",
+     "points": 52
+    },
+    {
+     "rank": 9,
+     "name": "ORTNER Maximilian",
+     "nation": "AUT",
+     "points": 51
+    },
+    {
+     "rank": 10,
+     "name": "LANISEK Anze",
+     "nation": "SLO",
+     "points": 50
+    }
+   ],
+   "jpn": [
+    {
+     "rank": 8,
+     "name": "KOBAYASHI Ryoyu",
+     "nation": "JPN",
+     "points": 52
+    },
+    {
+     "rank": 13,
+     "name": "NAKAMURA Naoki",
+     "nation": "JPN",
+     "points": 40
+    },
+    {
+     "rank": 25,
+     "name": "NIKAIDO Ren",
+     "nation": "JPN",
+     "points": 12
+    },
+    {
+     "rank": 29,
+     "name": "SATO Yukiya",
+     "nation": "JPN",
+     "points": 8
+    }
+   ]
+  },
+  "W": {
+   "top": [
+    {
+     "rank": 1,
+     "name": "KVANDAL Eirin Maria",
+     "nation": "NOR",
+     "points": 180
+    },
+    {
+     "rank": 2,
+     "name": "STROEM Anna Odine",
+     "nation": "NOR",
+     "points": 150
+    },
+    {
+     "rank": 3,
+     "name": "MIDTSKOGEN Ingvild Synnoeve",
+     "nation": "NOR",
+     "points": 120
+    },
+    {
+     "rank": 3,
+     "name": "HANSEN Gyda Westvold",
+     "nation": "NOR",
+     "points": 120
+    },
+    {
+     "rank": 5,
+     "name": "MARUYAMA Nozomi",
+     "nation": "JPN",
+     "points": 79
+    },
+    {
+     "rank": 6,
+     "name": "VODAN Nika",
+     "nation": "SLO",
+     "points": 72
+    },
+    {
+     "rank": 7,
+     "name": "TRAASERUD Heidi Dyhre",
+     "nation": "NOR",
+     "points": 63
+    },
+    {
+     "rank": 8,
+     "name": "WIEGELE Hannah",
+     "nation": "AUT",
+     "points": 62
+    },
+    {
+     "rank": 9,
+     "name": "FREITAG Selina",
+     "nation": "GER",
+     "points": 52
+    },
+    {
+     "rank": 10,
+     "name": "WESTMAN Frida",
+     "nation": "SWE",
+     "points": 45
+    }
+   ],
+   "jpn": [
+    {
+     "rank": 5,
+     "name": "MARUYAMA Nozomi",
+     "nation": "JPN",
+     "points": 79
+    },
+    {
+     "rank": 11,
+     "name": "ITO Yuki",
+     "nation": "JPN",
+     "points": 44
+    },
+    {
+     "rank": 17,
+     "name": "MIYAJIMA Ringo",
+     "nation": "JPN",
+     "points": 31
+    },
+    {
+     "rank": 19,
+     "name": "SETO Yuka",
+     "nation": "JPN",
+     "points": 26
+    }
+   ]
+  }
+ },
+ "notes": [
+  {
+   "date": "2026-11-28",
+   "text": "2026年11月20日（金）のリレハンメル（混合団体 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-11-28",
+   "text": "2026年11月21日（土）のリレハンメル（女子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-11-28",
+   "text": "2026年11月21日（土）のリレハンメル（男子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-11-28",
+   "text": "2026年11月22日（日）のリレハンメル（女子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-11-28",
+   "text": "2026年11月22日（日）のリレハンメル（男子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-11-28",
+   "text": "2026年11月28日（土）のルカ（男子 個人 ラージヒル）の結果を載せました。"
+  }
+ ],
+ "updated": "2026-11-28"
+}
