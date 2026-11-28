@@ -233,3 +233,4 @@ article > .panel[id^="section-"]{counter-increment:sec;position:relative;border-
   .h2i .ico{width:2rem;height:2rem}
   .flow-step{padding-left:3rem}
 }
+.ai-note{font-size:.75rem;color:#c8dbe7;text-align:right;padding:.25rem 1rem 0}
