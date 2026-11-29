@@ -327,47 +327,47 @@
     "top": [
      {
       "rank": 1,
-      "name": "KESSELI Juri",
-      "nation": "SUI",
-      "total": "2005"
+      "name": "EMBACHER Stephan",
+      "nation": "AUT",
+      "total": "304.8"
      },
      {
       "rank": 2,
-      "name": "VAGUL Kaimar",
-      "nation": "EST",
-      "total": "2007"
+      "name": "HAUSWIRTH Sandro",
+      "nation": "SUI",
+      "total": "297.9"
      },
      {
       "rank": 3,
-      "name": "PALOSAARI Vilho",
-      "nation": "FIN",
-      "total": "2004"
+      "name": "LINDVIK Marius",
+      "nation": "NOR",
+      "total": "295.0"
      }
     ],
     "jpn": [
      {
-      "rank": 7,
-      "name": "SATO Yukiya",
-      "nation": "JPN",
-      "total": "1995"
-     },
-     {
-      "rank": 22,
-      "name": "NAKAMURA Naoki",
-      "nation": "JPN",
-      "total": "1996"
-     },
-     {
-      "rank": 33,
+      "rank": 6,
       "name": "NIKAIDO Ren",
       "nation": "JPN",
-      "total": "2001"
+      "total": "289.7"
      },
      {
-      "rank": 38,
+      "rank": 11,
+      "name": "NAKAMURA Naoki",
+      "nation": "JPN",
+      "total": "269.3"
+     },
+     {
+      "rank": 17,
       "name": "KOBAYASHI Ryoyu",
       "nation": "JPN",
-      "total": "1996"
+      "total": "260.7"
+     },
+     {
+      "rank": 44,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "112.1"
      }
     ],
     "n": 50
@@ -396,12 +396,66 @@
    "tz": "Europe/Vienna",
    "kind": "Individual Normal Hill",
    "gender": "W",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Hinzenbach",
    "nation": "AUT",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "FETTNER Lisa",
+      "nation": "AUT",
+      "total": "239.7"
+     },
+     {
+      "rank": 2,
+      "name": "PREVC Nika",
+      "nation": "SLO",
+      "total": "239.0"
+     },
+     {
+      "rank": 3,
+      "name": "STROEM Anna Odine",
+      "nation": "NOR",
+      "total": "232.1"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 11,
+      "name": "MARUYAMA Nozomi",
+      "nation": "JPN",
+      "total": "211.1"
+     },
+     {
+      "rank": 19,
+      "name": "TAKANASHI Sara",
+      "nation": "JPN",
+      "total": "199.8"
+     },
+     {
+      "rank": 19,
+      "name": "ITO Yuki",
+      "nation": "JPN",
+      "total": "199.8"
+     },
+     {
+      "rank": 27,
+      "name": "SETO Yuka",
+      "nation": "JPN",
+      "total": "191.5"
+     },
+     {
+      "rank": 38,
+      "name": "MIYAJIMA Ringo",
+      "nation": "JPN",
+      "total": "90.3"
+     }
+    ],
+    "n": 40
+   }
   },
   {
    "raceid": "7820",
@@ -1431,84 +1485,84 @@
      "rank": 1,
      "name": "EMBACHER Stephan",
      "nation": "AUT",
-     "points": 145
+     "points": 245
     },
     {
-     "rank": 1,
-     "name": "SUNDAL Kristoffer Eriksen",
-     "nation": "NOR",
-     "points": 145
+     "rank": 2,
+     "name": "ZIMMERMANN Raffael",
+     "nation": "AUT",
+     "points": 172
     },
     {
      "rank": 3,
-     "name": "ZIMMERMANN Raffael",
-     "nation": "AUT",
-     "points": 140
+     "name": "SUNDAL Kristoffer Eriksen",
+     "nation": "NOR",
+     "points": 163
     },
     {
      "rank": 4,
      "name": "GRANERUD Halvor Egner",
      "nation": "NOR",
-     "points": 130
+     "points": 159
     },
     {
      "rank": 5,
-     "name": "LANGMO Isak Andreas",
-     "nation": "NOR",
-     "points": 89
+     "name": "HAUSWIRTH Sandro",
+     "nation": "SUI",
+     "points": 124
     },
     {
      "rank": 6,
-     "name": "HOERL Jan",
-     "nation": "AUT",
-     "points": 80
+     "name": "LINDVIK Marius",
+     "nation": "NOR",
+     "points": 109
     },
     {
      "rank": 7,
      "name": "TSCHOFENIG Daniel",
      "nation": "AUT",
-     "points": 74
+     "points": 103
     },
     {
      "rank": 8,
-     "name": "KOBAYASHI Ryoyu",
-     "nation": "JPN",
-     "points": 52
+     "name": "ORTNER Maximilian",
+     "nation": "AUT",
+     "points": 101
     },
     {
      "rank": 9,
-     "name": "ORTNER Maximilian",
+     "name": "HOERL Jan",
      "nation": "AUT",
-     "points": 51
+     "points": 100
     },
     {
      "rank": 10,
-     "name": "LANISEK Anze",
-     "nation": "SLO",
-     "points": 50
+     "name": "LANGMO Isak Andreas",
+     "nation": "NOR",
+     "points": 90
     }
    ],
    "jpn": [
     {
-     "rank": 8,
+     "rank": 12,
      "name": "KOBAYASHI Ryoyu",
      "nation": "JPN",
-     "points": 52
+     "points": 66
     },
     {
      "rank": 13,
      "name": "NAKAMURA Naoki",
      "nation": "JPN",
-     "points": 40
+     "points": 64
     },
     {
-     "rank": 25,
+     "rank": 16,
      "name": "NIKAIDO Ren",
      "nation": "JPN",
-     "points": 12
+     "points": 52
     },
     {
-     "rank": 29,
+     "rank": 33,
      "name": "SATO Yukiya",
      "nation": "JPN",
      "points": 8
@@ -1519,89 +1573,101 @@
    "top": [
     {
      "rank": 1,
+     "name": "STROEM Anna Odine",
+     "nation": "NOR",
+     "points": 210
+    },
+    {
+     "rank": 2,
      "name": "KVANDAL Eirin Maria",
      "nation": "NOR",
      "points": 180
     },
     {
-     "rank": 2,
-     "name": "STROEM Anna Odine",
-     "nation": "NOR",
-     "points": 150
-    },
-    {
      "rank": 3,
      "name": "MIDTSKOGEN Ingvild Synnoeve",
      "nation": "NOR",
+     "points": 156
+    },
+    {
+     "rank": 4,
+     "name": "FETTNER Lisa",
+     "nation": "AUT",
+     "points": 132
+    },
+    {
+     "rank": 5,
+     "name": "VODAN Nika",
+     "nation": "SLO",
+     "points": 122
+    },
+    {
+     "rank": 6,
+     "name": "PREVC Nika",
+     "nation": "SLO",
      "points": 120
     },
     {
-     "rank": 3,
+     "rank": 6,
      "name": "HANSEN Gyda Westvold",
      "nation": "NOR",
      "points": 120
     },
     {
-     "rank": 5,
+     "rank": 8,
      "name": "MARUYAMA Nozomi",
      "nation": "JPN",
-     "points": 79
-    },
-    {
-     "rank": 6,
-     "name": "VODAN Nika",
-     "nation": "SLO",
-     "points": 72
-    },
-    {
-     "rank": 7,
-     "name": "TRAASERUD Heidi Dyhre",
-     "nation": "NOR",
-     "points": 63
-    },
-    {
-     "rank": 8,
-     "name": "WIEGELE Hannah",
-     "nation": "AUT",
-     "points": 62
+     "points": 103
     },
     {
      "rank": 9,
-     "name": "FREITAG Selina",
-     "nation": "GER",
-     "points": 52
+     "name": "TRAASERUD Heidi Dyhre",
+     "nation": "NOR",
+     "points": 79
     },
     {
      "rank": 10,
-     "name": "WESTMAN Frida",
-     "nation": "SWE",
-     "points": 45
+     "name": "REISCH Agnes",
+     "nation": "GER",
+     "points": 74
+    },
+    {
+     "rank": 10,
+     "name": "FREITAG Selina",
+     "nation": "GER",
+     "points": 74
     }
    ],
    "jpn": [
     {
-     "rank": 5,
+     "rank": 8,
      "name": "MARUYAMA Nozomi",
      "nation": "JPN",
-     "points": 79
-    },
-    {
-     "rank": 11,
-     "name": "ITO Yuki",
-     "nation": "JPN",
-     "points": 44
+     "points": 103
     },
     {
      "rank": 17,
+     "name": "ITO Yuki",
+     "nation": "JPN",
+     "points": 56
+    },
+    {
+     "rank": 21,
      "name": "MIYAJIMA Ringo",
      "nation": "JPN",
      "points": 31
     },
     {
-     "rank": 19,
+     "rank": 23,
      "name": "SETO Yuka",
      "nation": "JPN",
-     "points": 26
+     "points": 30
+    },
+    {
+     "rank": 32,
+     "name": "TAKANASHI Sara",
+     "nation": "JPN",
+     "points": 12
     }
    ]
   }
@@ -1630,7 +1696,11 @@
   {
    "date": "2026-11-28",
    "text": "2026年11月28日（土）のルカ（男子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "2026年11月28日（土）のヒンツェンバッハ（女子 個人 ノーマルヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }
