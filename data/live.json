@@ -584,7 +584,22 @@
    "raceid": "7822",
    "event": "63026",
    "date": "2026-12-04",
-   "time": "",
+   "time": "15:45",
+   "tz": "Europe/Warsaw",
+   "kind": "Individual Large Hill",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Wisla",
+   "nation": "POL",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7823",
+   "event": "63026",
+   "date": "2026-12-05",
+   "time": "12:45",
    "tz": "Europe/Warsaw",
    "kind": "Individual Large Hill",
    "gender": "W",
@@ -599,7 +614,7 @@
    "raceid": "7805",
    "event": "63026",
    "date": "2026-12-05",
-   "time": "",
+   "time": "16:00",
    "tz": "Europe/Warsaw",
    "kind": "Individual Large Hill",
    "gender": "M",
@@ -611,25 +626,10 @@
    "result": null
   },
   {
-   "raceid": "7823",
-   "event": "63026",
-   "date": "2026-12-05",
-   "time": "",
-   "tz": "Europe/Warsaw",
-   "kind": "Individual Large Hill",
-   "gender": "W",
-   "results": false,
-   "cancelled": false,
-   "place": "Wisla",
-   "nation": "POL",
-   "cat": "WC",
-   "result": null
-  },
-  {
    "raceid": "7806",
    "event": "63026",
    "date": "2026-12-06",
-   "time": "",
+   "time": "15:40",
    "tz": "Europe/Warsaw",
    "kind": "Individual Large Hill",
    "gender": "M",
@@ -1818,5 +1818,5 @@
    "text": "2026年11月29日（日）のヒンツェンバッハ（女子 個人 ノーマルヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-04"
 }
