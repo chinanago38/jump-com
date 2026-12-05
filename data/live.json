@@ -588,12 +588,66 @@
    "tz": "Europe/Warsaw",
    "kind": "Individual Large Hill",
    "gender": "W",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Wisla",
    "nation": "POL",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "WESTMAN Frida",
+      "nation": "SWE",
+      "total": "259.4"
+     },
+     {
+      "rank": 2,
+      "name": "PREVC Nika",
+      "nation": "SLO",
+      "total": "256.5"
+     },
+     {
+      "rank": 3,
+      "name": "HANSEN Gyda Westvold",
+      "nation": "NOR",
+      "total": "256.4"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 7,
+      "name": "ITO Yuki",
+      "nation": "JPN",
+      "total": "243.5"
+     },
+     {
+      "rank": 9,
+      "name": "MARUYAMA Nozomi",
+      "nation": "JPN",
+      "total": "241.4"
+     },
+     {
+      "rank": 18,
+      "name": "MIYAJIMA Ringo",
+      "nation": "JPN",
+      "total": "207.8"
+     },
+     {
+      "rank": 23,
+      "name": "TAKANASHI Sara",
+      "nation": "JPN",
+      "total": "201.8"
+     },
+     {
+      "rank": 29,
+      "name": "SETO Yuka",
+      "nation": "JPN",
+      "total": "192.7"
+     }
+    ],
+    "n": 40
+   }
   },
   {
    "raceid": "7823",
@@ -618,12 +672,60 @@
    "tz": "Europe/Warsaw",
    "kind": "Individual Large Hill",
    "gender": "M",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Wisla",
    "nation": "POL",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "WASZEK Kamil",
+      "nation": "POL",
+      "total": "2006"
+     },
+     {
+      "rank": 2,
+      "name": "ZNISZCZOL Aleksander",
+      "nation": "POL",
+      "total": "1994"
+     },
+     {
+      "rank": 3,
+      "name": "OBLAK Rok",
+      "nation": "SLO",
+      "total": "2001"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 8,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "1995"
+     },
+     {
+      "rank": 24,
+      "name": "NAKAMURA Naoki",
+      "nation": "JPN",
+      "total": "1996"
+     },
+     {
+      "rank": 41,
+      "name": "NIKAIDO Ren",
+      "nation": "JPN",
+      "total": "2001"
+     },
+     {
+      "rank": 46,
+      "name": "KOBAYASHI Ryoyu",
+      "nation": "JPN",
+      "total": "1996"
+     }
+    ],
+    "n": 50
+   }
   },
   {
    "raceid": "7806",
@@ -1687,63 +1789,63 @@
    "top": [
     {
      "rank": 1,
-     "name": "STROEM Anna Odine",
-     "nation": "NOR",
-     "points": 242
+     "name": "PREVC Nika",
+     "nation": "SLO",
+     "points": 300
     },
     {
      "rank": 2,
-     "name": "PREVC Nika",
-     "nation": "SLO",
-     "points": 220
+     "name": "STROEM Anna Odine",
+     "nation": "NOR",
+     "points": 292
     },
     {
      "rank": 3,
-     "name": "FETTNER Lisa",
-     "nation": "AUT",
-     "points": 212
+     "name": "MIDTSKOGEN Ingvild Synnoeve",
+     "nation": "NOR",
+     "points": 241
     },
     {
      "rank": 4,
-     "name": "MIDTSKOGEN Ingvild Synnoeve",
-     "nation": "NOR",
-     "points": 201
+     "name": "FETTNER Lisa",
+     "nation": "AUT",
+     "points": 236
     },
     {
      "rank": 5,
      "name": "KVANDAL Eirin Maria",
      "nation": "NOR",
-     "points": 180
+     "points": 225
     },
     {
      "rank": 6,
      "name": "VODAN Nika",
      "nation": "SLO",
-     "points": 172
+     "points": 194
     },
     {
      "rank": 7,
-     "name": "REISCH Agnes",
-     "nation": "GER",
-     "points": 134
+     "name": "HANSEN Gyda Westvold",
+     "nation": "NOR",
+     "points": 180
     },
     {
      "rank": 8,
-     "name": "HANSEN Gyda Westvold",
-     "nation": "NOR",
-     "points": 120
+     "name": "REISCH Agnes",
+     "nation": "GER",
+     "points": 166
     },
     {
      "rank": 9,
-     "name": "TRAASERUD Heidi Dyhre",
-     "nation": "NOR",
-     "points": 119
+     "name": "WESTMAN Frida",
+     "nation": "SWE",
+     "points": 155
     },
     {
      "rank": 10,
      "name": "MARUYAMA Nozomi",
      "nation": "JPN",
-     "points": 117
+     "points": 146
     }
    ],
    "jpn": [
@@ -1751,31 +1853,31 @@
      "rank": 10,
      "name": "MARUYAMA Nozomi",
      "nation": "JPN",
-     "points": 117
+     "points": 146
     },
     {
-     "rank": 15,
+     "rank": 12,
      "name": "ITO Yuki",
      "nation": "JPN",
-     "points": 74
+     "points": 110
     },
     {
      "rank": 23,
      "name": "MIYAJIMA Ringo",
      "nation": "JPN",
-     "points": 39
+     "points": 52
     },
     {
      "rank": 24,
      "name": "TAKANASHI Sara",
      "nation": "JPN",
-     "points": 38
+     "points": 46
     },
     {
-     "rank": 25,
+     "rank": 28,
      "name": "SETO Yuka",
      "nation": "JPN",
-     "points": 32
+     "points": 34
     }
    ]
   }
@@ -1816,7 +1918,15 @@
   {
    "date": "2026-11-30",
    "text": "2026年11月29日（日）のヒンツェンバッハ（女子 個人 ノーマルヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "2026年12月4日（金）のヴィスワ（女子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "2026年12月5日（土）のヴィスワ（男子 個人 ラージヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }
