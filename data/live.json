@@ -789,12 +789,66 @@
    "tz": "Europe/Warsaw",
    "kind": "Individual Large Hill",
    "gender": "M",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Wisla",
    "nation": "POL",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "EMBACHER Stephan",
+      "nation": "AUT",
+      "total": "309.4"
+     },
+     {
+      "rank": 2,
+      "name": "NIKAIDO Ren",
+      "nation": "JPN",
+      "total": "301.2"
+     },
+     {
+      "rank": 3,
+      "name": "LANISEK Anze",
+      "nation": "SLO",
+      "total": "297.4"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 2,
+      "name": "NIKAIDO Ren",
+      "nation": "JPN",
+      "total": "301.2"
+     },
+     {
+      "rank": 29,
+      "name": "NAKAMURA Naoki",
+      "nation": "JPN",
+      "total": "261.9"
+     },
+     {
+      "rank": 47,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "116.2"
+     },
+     {
+      "rank": 49,
+      "name": "NAKAMURA Yuto",
+      "nation": "JPN",
+      "total": "108.8"
+     },
+     {
+      "rank": 8,
+      "name": "KOBAYASHI Ryoyu",
+      "nation": "JPN",
+      "total": "1996"
+     }
+    ],
+    "n": 50
+   }
   },
   {
    "raceid": "7808",
@@ -1749,69 +1803,69 @@
      "rank": 1,
      "name": "EMBACHER Stephan",
      "nation": "AUT",
-     "points": 390
+     "points": 490
     },
     {
      "rank": 2,
-     "name": "SUNDAL Kristoffer Eriksen",
-     "nation": "NOR",
-     "points": 222
+     "name": "HOERL Jan",
+     "nation": "AUT",
+     "points": 270
     },
     {
      "rank": 3,
      "name": "ORTNER Maximilian",
      "nation": "AUT",
-     "points": 221
+     "points": 257
     },
     {
      "rank": 4,
-     "name": "HOERL Jan",
+     "name": "ZIMMERMANN Raffael",
      "nation": "AUT",
-     "points": 220
+     "points": 240
     },
     {
      "rank": 5,
-     "name": "ZIMMERMANN Raffael",
-     "nation": "AUT",
-     "points": 208
+     "name": "SUNDAL Kristoffer Eriksen",
+     "nation": "NOR",
+     "points": 237
     },
     {
      "rank": 6,
-     "name": "LINDVIK Marius",
-     "nation": "NOR",
-     "points": 199
+     "name": "LANISEK Anze",
+     "nation": "SLO",
+     "points": 236
     },
     {
      "rank": 7,
      "name": "LANGMO Isak Andreas",
      "nation": "NOR",
-     "points": 192
+     "points": 232
     },
     {
      "rank": 8,
-     "name": "LANISEK Anze",
-     "nation": "SLO",
-     "points": 176
+     "name": "LINDVIK Marius",
+     "nation": "NOR",
+     "points": 223
     },
     {
      "rank": 9,
-     "name": "GRANERUD Halvor Egner",
-     "nation": "NOR",
-     "points": 174
+     "name": "NIKAIDO Ren",
+     "nation": "JPN",
+     "points": 198
     },
     {
      "rank": 10,
-     "name": "HAUSWIRTH Sandro",
-     "nation": "SUI",
-     "points": 164
+     "name": "GRANERUD Halvor Egner",
+     "nation": "NOR",
+     "points": 187
     }
    ],
    "jpn": [
     {
-     "rank": 13,
+     "rank": 9,
      "name": "NIKAIDO Ren",
      "nation": "JPN",
-     "points": 118
+     "points": 198
     },
     {
      "rank": 14,
@@ -1820,13 +1874,13 @@
      "points": 114
     },
     {
-     "rank": 17,
+     "rank": 18,
      "name": "NAKAMURA Naoki",
      "nation": "JPN",
-     "points": 83
+     "points": 85
     },
     {
-     "rank": 37,
+     "rank": 38,
      "name": "SATO Yukiya",
      "nation": "JPN",
      "points": 8
@@ -1984,7 +2038,11 @@
   {
    "date": "2026-12-06",
    "text": "2026年12月5日（土）のヴィスワ（女子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "2026年12月6日（日）のヴィスワ（男子 個人 ラージヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }
