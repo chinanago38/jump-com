@@ -854,24 +854,9 @@
    "raceid": "7808",
    "event": "63027",
    "date": "2026-12-11",
-   "time": "",
+   "time": "16:10",
    "tz": "Europe/Berlin",
    "kind": "Team Large Hill",
-   "gender": "M",
-   "results": false,
-   "cancelled": false,
-   "place": "Titisee-Neustadt",
-   "nation": "GER",
-   "cat": "WC",
-   "result": null
-  },
-  {
-   "raceid": "7810",
-   "event": "63027",
-   "date": "2026-12-12",
-   "time": "",
-   "tz": "Europe/Berlin",
-   "kind": "Individual Large Hill",
    "gender": "M",
    "results": false,
    "cancelled": false,
@@ -884,7 +869,7 @@
    "raceid": "7825",
    "event": "63027",
    "date": "2026-12-12",
-   "time": "",
+   "time": "13:00",
    "tz": "Europe/Berlin",
    "kind": "Individual Large Hill",
    "gender": "W",
@@ -896,10 +881,10 @@
    "result": null
   },
   {
-   "raceid": "7811",
+   "raceid": "7810",
    "event": "63027",
-   "date": "2026-12-13",
-   "time": "",
+   "date": "2026-12-12",
+   "time": "15:40",
    "tz": "Europe/Berlin",
    "kind": "Individual Large Hill",
    "gender": "M",
@@ -914,10 +899,25 @@
    "raceid": "7826",
    "event": "63027",
    "date": "2026-12-13",
-   "time": "",
+   "time": "13:00",
    "tz": "Europe/Berlin",
    "kind": "Individual Large Hill",
    "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Titisee-Neustadt",
+   "nation": "GER",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7811",
+   "event": "63027",
+   "date": "2026-12-13",
+   "time": "15:30",
+   "tz": "Europe/Berlin",
+   "kind": "Individual Large Hill",
+   "gender": "M",
    "results": false,
    "cancelled": false,
    "place": "Titisee-Neustadt",
@@ -2044,5 +2044,5 @@
    "text": "2026年12月6日（日）のヴィスワ（男子 個人 ラージヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-12-07"
+ "updated": "2026-12-11"
 }
