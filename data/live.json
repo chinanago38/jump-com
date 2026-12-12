@@ -858,12 +858,42 @@
    "tz": "Europe/Berlin",
    "kind": "Team Large Hill",
    "gender": "M",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Titisee-Neustadt",
    "nation": "GER",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "",
+      "nation": "AUT",
+      "total": "1086.9"
+     },
+     {
+      "rank": 2,
+      "name": "",
+      "nation": "JPN",
+      "total": "1073.1"
+     },
+     {
+      "rank": 3,
+      "name": "",
+      "nation": "NOR",
+      "total": "1031.9"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 2,
+      "name": "",
+      "nation": "JPN",
+      "total": "1073.1"
+     }
+    ],
+    "n": 12
+   }
   },
   {
    "raceid": "7825",
@@ -873,12 +903,66 @@
    "tz": "Europe/Berlin",
    "kind": "Individual Large Hill",
    "gender": "W",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Titisee-Neustadt",
    "nation": "GER",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "SCHARFENBERG Anna-Fay",
+      "nation": "GER",
+      "total": "2006"
+     },
+     {
+      "rank": 2,
+      "name": "ARNET Sina",
+      "nation": "SUI",
+      "total": "2005"
+     },
+     {
+      "rank": 3,
+      "name": "BJOERSETH Thea Minyan",
+      "nation": "NOR",
+      "total": "2003"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 23,
+      "name": "TAKANASHI Sara",
+      "nation": "JPN",
+      "total": "1996"
+     },
+     {
+      "rank": 27,
+      "name": "SETO Yuka",
+      "nation": "JPN",
+      "total": "1997"
+     },
+     {
+      "rank": 33,
+      "name": "MIYAJIMA Ringo",
+      "nation": "JPN",
+      "total": "2003"
+     },
+     {
+      "rank": 35,
+      "name": "MARUYAMA Nozomi",
+      "nation": "JPN",
+      "total": "1998"
+     },
+     {
+      "rank": 37,
+      "name": "ITO Yuki",
+      "nation": "JPN",
+      "total": "1994"
+     }
+    ],
+    "n": 40
+   }
   },
   {
    "raceid": "7810",
@@ -888,12 +972,66 @@
    "tz": "Europe/Berlin",
    "kind": "Individual Large Hill",
    "gender": "M",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Titisee-Neustadt",
    "nation": "GER",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "KYTOSAHO Niko",
+      "nation": "FIN",
+      "total": "1999"
+     },
+     {
+      "rank": 2,
+      "name": "INSAM Alex",
+      "nation": "ITA",
+      "total": "1997"
+     },
+     {
+      "rank": 3,
+      "name": "CHERVET Jules",
+      "nation": "FRA",
+      "total": "2003"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 10,
+      "name": "NAKAMURA Yuto",
+      "nation": "JPN",
+      "total": "1997"
+     },
+     {
+      "rank": 23,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "1995"
+     },
+     {
+      "rank": 36,
+      "name": "NAKAMURA Naoki",
+      "nation": "JPN",
+      "total": "1996"
+     },
+     {
+      "rank": 40,
+      "name": "KOBAYASHI Ryoyu",
+      "nation": "JPN",
+      "total": "1996"
+     },
+     {
+      "rank": 48,
+      "name": "NIKAIDO Ren",
+      "nation": "JPN",
+      "total": "2001"
+     }
+    ],
+    "n": 50
+   }
   },
   {
    "raceid": "7826",
@@ -2042,7 +2180,19 @@
   {
    "date": "2026-12-07",
    "text": "2026年12月6日（日）のヴィスワ（男子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "2026年12月11日（金）のティティゼー＝ノイシュタット（男子 団体 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "2026年12月12日（土）のティティゼー＝ノイシュタット（女子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "2026年12月12日（土）のティティゼー＝ノイシュタット（男子 個人 ラージヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }
