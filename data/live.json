@@ -1172,25 +1172,10 @@
    }
   },
   {
-   "raceid": "7815",
-   "event": "63028",
-   "date": "2026-12-19",
-   "time": "",
-   "tz": "Europe/Zurich",
-   "kind": "Individual Large Hill",
-   "gender": "M",
-   "results": false,
-   "cancelled": false,
-   "place": "Engelberg",
-   "nation": "SUI",
-   "cat": "WC",
-   "result": null
-  },
-  {
    "raceid": "7814",
    "event": "63028",
    "date": "2026-12-19",
-   "time": "",
+   "time": "13:15",
    "tz": "Europe/Zurich",
    "kind": "Individual Large Hill",
    "gender": "W",
@@ -1202,10 +1187,10 @@
    "result": null
   },
   {
-   "raceid": "7816",
+   "raceid": "7815",
    "event": "63028",
-   "date": "2026-12-20",
-   "time": "",
+   "date": "2026-12-19",
+   "time": "16:00",
    "tz": "Europe/Zurich",
    "kind": "Individual Large Hill",
    "gender": "M",
@@ -1220,10 +1205,25 @@
    "raceid": "7817",
    "event": "63028",
    "date": "2026-12-20",
-   "time": "",
+   "time": "13:30",
    "tz": "Europe/Zurich",
    "kind": "Individual Large Hill",
    "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Engelberg",
+   "nation": "SUI",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "7816",
+   "event": "63028",
+   "date": "2026-12-20",
+   "time": "16:00",
+   "tz": "Europe/Zurich",
+   "kind": "Individual Large Hill",
+   "gender": "M",
    "results": false,
    "cancelled": false,
    "place": "Engelberg",
@@ -2310,5 +2310,5 @@
    "text": "2026年12月13日（日）のティティゼー＝ノイシュタット（男子 個人 ラージヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-18"
 }
