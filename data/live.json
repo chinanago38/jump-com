@@ -1179,12 +1179,66 @@
    "tz": "Europe/Zurich",
    "kind": "Individual Large Hill",
    "gender": "W",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Engelberg",
    "nation": "SUI",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "KOMAR Katra",
+      "nation": "SLO",
+      "total": "2001"
+     },
+     {
+      "rank": 2,
+      "name": "GOERLICH Luisa",
+      "nation": "GER",
+      "total": "1998"
+     },
+     {
+      "rank": 3,
+      "name": "THOMAS COUTURAUD Marie",
+      "nation": "FRA",
+      "total": "2007"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 21,
+      "name": "SATO Yuzuki",
+      "nation": "JPN",
+      "total": "2007"
+     },
+     {
+      "rank": 23,
+      "name": "TAKANASHI Sara",
+      "nation": "JPN",
+      "total": "1996"
+     },
+     {
+      "rank": 32,
+      "name": "SETO Yuka",
+      "nation": "JPN",
+      "total": "1997"
+     },
+     {
+      "rank": 39,
+      "name": "ITO Yuki",
+      "nation": "JPN",
+      "total": "1994"
+     },
+     {
+      "rank": 40,
+      "name": "MARUYAMA Nozomi",
+      "nation": "JPN",
+      "total": "1998"
+     }
+    ],
+    "n": 40
+   }
   },
   {
    "raceid": "7815",
@@ -1194,12 +1248,66 @@
    "tz": "Europe/Zurich",
    "kind": "Individual Large Hill",
    "gender": "M",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Engelberg",
    "nation": "SUI",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "AMMANN Simon",
+      "nation": "SUI",
+      "total": "1981"
+     },
+     {
+      "rank": 2,
+      "name": "IMHOF Remo",
+      "nation": "SUI",
+      "total": "2003"
+     },
+     {
+      "rank": 3,
+      "name": "WELLINGER Andreas",
+      "nation": "GER",
+      "total": "1995"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 11,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "1995"
+     },
+     {
+      "rank": 18,
+      "name": "NAKAMURA Yuto",
+      "nation": "JPN",
+      "total": "1997"
+     },
+     {
+      "rank": 37,
+      "name": "NAKAMURA Naoki",
+      "nation": "JPN",
+      "total": "1996"
+     },
+     {
+      "rank": 45,
+      "name": "KOBAYASHI Ryoyu",
+      "nation": "JPN",
+      "total": "1996"
+     },
+     {
+      "rank": 49,
+      "name": "NIKAIDO Ren",
+      "nation": "JPN",
+      "total": "2001"
+     }
+    ],
+    "n": 50
+   }
   },
   {
    "raceid": "7817",
@@ -2308,7 +2416,15 @@
   {
    "date": "2026-12-13",
    "text": "2026年12月13日（日）のティティゼー＝ノイシュタット（男子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "2026年12月19日（土）のエンゲルベルク（女子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "2026年12月19日（土）のエンゲルベルク（男子 個人 ラージヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }
