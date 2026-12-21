@@ -1326,56 +1326,56 @@
     "top": [
      {
       "rank": 1,
-      "name": "FREITAG Selina",
-      "nation": "GER",
-      "total": "2001"
+      "name": "ITO Yuki",
+      "nation": "JPN",
+      "total": "280.3"
      },
      {
       "rank": 2,
-      "name": "TWARDOSZ Anna",
-      "nation": "POL",
-      "total": "2001"
+      "name": "PREVC Nika",
+      "nation": "SLO",
+      "total": "269.1"
      },
      {
       "rank": 3,
-      "name": "KARPIEL Kamila",
-      "nation": "POL",
-      "total": "2001"
+      "name": "MARUYAMA Nozomi",
+      "nation": "JPN",
+      "total": "267.0"
      }
     ],
     "jpn": [
      {
-      "rank": 25,
-      "name": "SATO Yuzuki",
-      "nation": "JPN",
-      "total": "2007"
-     },
-     {
-      "rank": 26,
-      "name": "TAKANASHI Sara",
-      "nation": "JPN",
-      "total": "1996"
-     },
-     {
-      "rank": 30,
-      "name": "SETO Yuka",
-      "nation": "JPN",
-      "total": "1997"
-     },
-     {
-      "rank": 40,
+      "rank": 1,
       "name": "ITO Yuki",
       "nation": "JPN",
-      "total": "1994"
+      "total": "280.3"
      },
      {
-      "rank": 43,
+      "rank": 3,
       "name": "MARUYAMA Nozomi",
       "nation": "JPN",
-      "total": "1998"
+      "total": "267.0"
+     },
+     {
+      "rank": 10,
+      "name": "TAKANASHI Sara",
+      "nation": "JPN",
+      "total": "243.5"
+     },
+     {
+      "rank": 11,
+      "name": "SETO Yuka",
+      "nation": "JPN",
+      "total": "243.0"
+     },
+     {
+      "rank": 21,
+      "name": "SATO Yuzuki",
+      "nation": "JPN",
+      "total": "220.5"
      }
     ],
-    "n": 43
+    "n": 40
    }
   },
   {
@@ -1395,53 +1395,53 @@
     "top": [
      {
       "rank": 1,
-      "name": "TRUNZ Felix",
-      "nation": "SUI",
-      "total": "2006"
+      "name": "LINDVIK Marius",
+      "nation": "NOR",
+      "total": "335.6"
      },
      {
       "rank": 2,
-      "name": "WASSER Yanick",
-      "nation": "SUI",
-      "total": "2004"
+      "name": "EMBACHER Stephan",
+      "nation": "AUT",
+      "total": "332.9"
      },
      {
       "rank": 3,
-      "name": "ZNISZCZOL Aleksander",
-      "nation": "POL",
-      "total": "1994"
+      "name": "NIKAIDO Ren",
+      "nation": "JPN",
+      "total": "328.2"
      }
     ],
     "jpn": [
      {
-      "rank": 27,
-      "name": "NAKAMURA Yuto",
-      "nation": "JPN",
-      "total": "1997"
-     },
-     {
-      "rank": 33,
-      "name": "SATO Yukiya",
-      "nation": "JPN",
-      "total": "1995"
-     },
-     {
-      "rank": 38,
-      "name": "NAKAMURA Naoki",
-      "nation": "JPN",
-      "total": "1996"
-     },
-     {
-      "rank": 46,
-      "name": "KOBAYASHI Ryoyu",
-      "nation": "JPN",
-      "total": "1996"
-     },
-     {
-      "rank": 51,
+      "rank": 3,
       "name": "NIKAIDO Ren",
       "nation": "JPN",
-      "total": "2001"
+      "total": "328.2"
+     },
+     {
+      "rank": 5,
+      "name": "KOBAYASHI Ryoyu",
+      "nation": "JPN",
+      "total": "320.9"
+     },
+     {
+      "rank": 19,
+      "name": "NAKAMURA Naoki",
+      "nation": "JPN",
+      "total": "288.4"
+     },
+     {
+      "rank": 24,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "277.5"
+     },
+     {
+      "rank": 26,
+      "name": "NAKAMURA Yuto",
+      "nation": "JPN",
+      "total": "273.6"
      }
     ],
     "n": 52
@@ -2265,61 +2265,61 @@
      "rank": 1,
      "name": "EMBACHER Stephan",
      "nation": "AUT",
-     "points": 586
+     "points": 666
     },
     {
      "rank": 2,
      "name": "LINDVIK Marius",
      "nation": "NOR",
-     "points": 423
+     "points": 523
     },
     {
      "rank": 3,
      "name": "ORTNER Maximilian",
      "nation": "AUT",
-     "points": 398
+     "points": 430
     },
     {
      "rank": 4,
      "name": "NIKAIDO Ren",
      "nation": "JPN",
-     "points": 368
+     "points": 428
     },
     {
      "rank": 5,
      "name": "ZIMMERMANN Raffael",
      "nation": "AUT",
-     "points": 367
+     "points": 391
     },
     {
      "rank": 6,
      "name": "KOBAYASHI Ryoyu",
      "nation": "JPN",
-     "points": 330
+     "points": 375
     },
     {
      "rank": 7,
      "name": "HOERL Jan",
      "nation": "AUT",
-     "points": 324
+     "points": 374
     },
     {
      "rank": 8,
      "name": "LANISEK Anze",
      "nation": "SLO",
-     "points": 310
+     "points": 325
     },
     {
      "rank": 9,
      "name": "LANGMO Isak Andreas",
      "nation": "NOR",
-     "points": 304
+     "points": 320
     },
     {
      "rank": 10,
      "name": "SUNDAL Kristoffer Eriksen",
      "nation": "NOR",
-     "points": 275
+     "points": 288
     }
    ],
    "jpn": [
@@ -2327,31 +2327,31 @@
      "rank": 4,
      "name": "NIKAIDO Ren",
      "nation": "JPN",
-     "points": 368
+     "points": 428
     },
     {
      "rank": 6,
      "name": "KOBAYASHI Ryoyu",
      "nation": "JPN",
-     "points": 330
+     "points": 375
     },
     {
      "rank": 17,
      "name": "NAKAMURA Naoki",
      "nation": "JPN",
-     "points": 171
+     "points": 183
     },
     {
-     "rank": 34,
+     "rank": 30,
      "name": "SATO Yukiya",
      "nation": "JPN",
-     "points": 41
+     "points": 48
     },
     {
-     "rank": 45,
+     "rank": 40,
      "name": "NAKAMURA Yuto",
      "nation": "JPN",
-     "points": 6
+     "points": 11
     }
    ]
   },
@@ -2361,99 +2361,99 @@
      "rank": 1,
      "name": "PREVC Nika",
      "nation": "SLO",
-     "points": 640
+     "points": 720
     },
     {
      "rank": 2,
      "name": "MIDTSKOGEN Ingvild Synnoeve",
      "nation": "NOR",
-     "points": 473
+     "points": 482
     },
     {
      "rank": 3,
      "name": "KVANDAL Eirin Maria",
      "nation": "NOR",
-     "points": 391
+     "points": 441
     },
     {
      "rank": 4,
-     "name": "STROEM Anna Odine",
-     "nation": "NOR",
-     "points": 370
+     "name": "ITO Yuki",
+     "nation": "JPN",
+     "points": 429
     },
     {
      "rank": 5,
      "name": "MARUYAMA Nozomi",
      "nation": "JPN",
-     "points": 361
+     "points": 421
     },
     {
      "rank": 6,
-     "name": "REISCH Agnes",
-     "nation": "GER",
-     "points": 341
+     "name": "STROEM Anna Odine",
+     "nation": "NOR",
+     "points": 383
     },
     {
      "rank": 7,
-     "name": "FETTNER Lisa",
-     "nation": "AUT",
-     "points": 333
+     "name": "REISCH Agnes",
+     "nation": "GER",
+     "points": 377
     },
     {
      "rank": 8,
-     "name": "ITO Yuki",
-     "nation": "JPN",
-     "points": 329
+     "name": "FETTNER Lisa",
+     "nation": "AUT",
+     "points": 355
     },
     {
      "rank": 9,
      "name": "HANSEN Gyda Westvold",
      "nation": "NOR",
-     "points": 317
+     "points": 349
     },
     {
      "rank": 10,
      "name": "VODAN Nika",
      "nation": "SLO",
-     "points": 295
+     "points": 335
     }
    ],
    "jpn": [
     {
+     "rank": 4,
+     "name": "ITO Yuki",
+     "nation": "JPN",
+     "points": 429
+    },
+    {
      "rank": 5,
      "name": "MARUYAMA Nozomi",
      "nation": "JPN",
-     "points": 361
+     "points": 421
     },
     {
-     "rank": 8,
-     "name": "ITO Yuki",
-     "nation": "JPN",
-     "points": 329
-    },
-    {
-     "rank": 22,
+     "rank": 21,
      "name": "SETO Yuka",
      "nation": "JPN",
-     "points": 93
+     "points": 117
     },
     {
      "rank": 23,
      "name": "TAKANASHI Sara",
      "nation": "JPN",
-     "points": 83
+     "points": 109
     },
     {
-     "rank": 25,
+     "rank": 26,
      "name": "MIYAJIMA Ringo",
      "nation": "JPN",
      "points": 68
     },
     {
-     "rank": 38,
+     "rank": 37,
      "name": "SATO Yuzuki",
      "nation": "JPN",
-     "points": 12
+     "points": 22
     }
    ]
   }
@@ -2548,5 +2548,5 @@
    "text": "2026年12月20日（日）のエンゲルベルク（男子 個人 ラージヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }
