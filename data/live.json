@@ -1451,7 +1451,7 @@
    "raceid": "7829",
    "event": "63030",
    "date": "2026-12-28",
-   "time": "",
+   "time": "15:15",
    "tz": "Europe/Berlin",
    "kind": "Individual Large Hill",
    "gender": "W",
@@ -1466,7 +1466,7 @@
    "raceid": "7830",
    "event": "63030",
    "date": "2026-12-29",
-   "time": "",
+   "time": "16:30",
    "tz": "Europe/Berlin",
    "kind": "Individual Large Hill",
    "gender": "M",
@@ -2548,5 +2548,5 @@
    "text": "2026年12月20日（日）のエンゲルベルク（男子 個人 ラージヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-28"
 }
