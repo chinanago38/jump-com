@@ -1455,12 +1455,66 @@
    "tz": "Europe/Berlin",
    "kind": "Individual Large Hill",
    "gender": "W",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Oberstdorf",
    "nation": "GER",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "KVANDAL Eirin Maria",
+      "nation": "NOR",
+      "total": "294.8"
+     },
+     {
+      "rank": 2,
+      "name": "PREVC Nika",
+      "nation": "SLO",
+      "total": "291.2"
+     },
+     {
+      "rank": 3,
+      "name": "MARUYAMA Nozomi",
+      "nation": "JPN",
+      "total": "288.6"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 3,
+      "name": "MARUYAMA Nozomi",
+      "nation": "JPN",
+      "total": "288.6"
+     },
+     {
+      "rank": 7,
+      "name": "ITO Yuki",
+      "nation": "JPN",
+      "total": "256.9"
+     },
+     {
+      "rank": 21,
+      "name": "SETO Yuka",
+      "nation": "JPN",
+      "total": "112.4"
+     },
+     {
+      "rank": 27,
+      "name": "TAKANASHI Sara",
+      "nation": "JPN",
+      "total": "102.7"
+     },
+     {
+      "rank": 29,
+      "name": "SATO Yuzuki",
+      "nation": "JPN",
+      "total": "94.8"
+     }
+    ],
+    "n": 30
+   }
   },
   {
    "raceid": "7830",
@@ -1470,12 +1524,66 @@
    "tz": "Europe/Berlin",
    "kind": "Individual Large Hill",
    "gender": "M",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Oberstdorf",
    "nation": "GER",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "GRANERUD Halvor Egner",
+      "nation": "NOR",
+      "total": "1996"
+     },
+     {
+      "rank": 2,
+      "name": "IMHOF Remo",
+      "nation": "SUI",
+      "total": "2003"
+     },
+     {
+      "rank": 3,
+      "name": "COLBY Jason",
+      "nation": "USA",
+      "total": "2006"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 16,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "1995"
+     },
+     {
+      "rank": 34,
+      "name": "NAKAMURA Naoki",
+      "nation": "JPN",
+      "total": "1996"
+     },
+     {
+      "rank": 36,
+      "name": "KOBAYASHI Ryoyu",
+      "nation": "JPN",
+      "total": "1996"
+     },
+     {
+      "rank": 45,
+      "name": "NAKAMURA Yuto",
+      "nation": "JPN",
+      "total": "1997"
+     },
+     {
+      "rank": 46,
+      "name": "NIKAIDO Ren",
+      "nation": "JPN",
+      "total": "2001"
+     }
+    ],
+    "n": 50
+   }
   },
   {
    "raceid": "7913",
@@ -1500,12 +1608,66 @@
    "tz": "Europe/Amsterdam",
    "kind": "Individual Large Hill",
    "gender": "W",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "FIS Four Hills Tournament",
    "nation": "FIS",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "KVANDAL Eirin Maria",
+      "nation": "NOR",
+      "total": "294.8"
+     },
+     {
+      "rank": 2,
+      "name": "PREVC Nika",
+      "nation": "SLO",
+      "total": "291.2"
+     },
+     {
+      "rank": 3,
+      "name": "MARUYAMA Nozomi",
+      "nation": "JPN",
+      "total": "288.6"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 3,
+      "name": "MARUYAMA Nozomi",
+      "nation": "JPN",
+      "total": "288.6"
+     },
+     {
+      "rank": 7,
+      "name": "ITO Yuki",
+      "nation": "JPN",
+      "total": "256.9"
+     },
+     {
+      "rank": 21,
+      "name": "SETO Yuka",
+      "nation": "JPN",
+      "total": "112.4"
+     },
+     {
+      "rank": 27,
+      "name": "TAKANASHI Sara",
+      "nation": "JPN",
+      "total": "102.7"
+     },
+     {
+      "rank": 29,
+      "name": "SATO Yuzuki",
+      "nation": "JPN",
+      "total": "94.8"
+     }
+    ],
+    "n": 30
+   }
   },
   {
    "raceid": "7833",
@@ -2361,87 +2523,87 @@
      "rank": 1,
      "name": "PREVC Nika",
      "nation": "SLO",
-     "points": 720
+     "points": 800
     },
     {
      "rank": 2,
-     "name": "MIDTSKOGEN Ingvild Synnoeve",
+     "name": "KVANDAL Eirin Maria",
      "nation": "NOR",
-     "points": 482
+     "points": 541
     },
     {
      "rank": 3,
-     "name": "KVANDAL Eirin Maria",
+     "name": "MIDTSKOGEN Ingvild Synnoeve",
      "nation": "NOR",
-     "points": 441
+     "points": 508
     },
     {
      "rank": 4,
-     "name": "ITO Yuki",
+     "name": "MARUYAMA Nozomi",
      "nation": "JPN",
-     "points": 429
+     "points": 481
     },
     {
      "rank": 5,
-     "name": "MARUYAMA Nozomi",
+     "name": "ITO Yuki",
      "nation": "JPN",
-     "points": 421
+     "points": 465
     },
     {
      "rank": 6,
      "name": "STROEM Anna Odine",
      "nation": "NOR",
-     "points": 383
+     "points": 403
     },
     {
      "rank": 7,
-     "name": "REISCH Agnes",
-     "nation": "GER",
-     "points": 377
+     "name": "HANSEN Gyda Westvold",
+     "nation": "NOR",
+     "points": 389
     },
     {
      "rank": 8,
-     "name": "FETTNER Lisa",
-     "nation": "AUT",
-     "points": 355
+     "name": "REISCH Agnes",
+     "nation": "GER",
+     "points": 388
     },
     {
      "rank": 9,
-     "name": "HANSEN Gyda Westvold",
-     "nation": "NOR",
-     "points": 349
+     "name": "FETTNER Lisa",
+     "nation": "AUT",
+     "points": 370
     },
     {
      "rank": 10,
      "name": "VODAN Nika",
      "nation": "SLO",
-     "points": 335
+     "points": 351
     }
    ],
    "jpn": [
     {
      "rank": 4,
-     "name": "ITO Yuki",
+     "name": "MARUYAMA Nozomi",
      "nation": "JPN",
-     "points": 429
+     "points": 481
     },
     {
      "rank": 5,
-     "name": "MARUYAMA Nozomi",
+     "name": "ITO Yuki",
      "nation": "JPN",
-     "points": 421
+     "points": 465
     },
     {
-     "rank": 21,
+     "rank": 20,
      "name": "SETO Yuka",
      "nation": "JPN",
-     "points": 117
+     "points": 127
     },
     {
      "rank": 23,
      "name": "TAKANASHI Sara",
      "nation": "JPN",
-     "points": 109
+     "points": 113
     },
     {
      "rank": 26,
@@ -2453,7 +2615,7 @@
      "rank": 37,
      "name": "SATO Yuzuki",
      "nation": "JPN",
-     "points": 22
+     "points": 24
     }
    ]
   }
@@ -2546,7 +2708,19 @@
   {
    "date": "2026-12-20",
    "text": "2026年12月20日（日）のエンゲルベルク（男子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "2026年12月28日（月）のオーベルストドルフ（女子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "2026年12月29日（火）のオーベルストドルフ（男子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "2026年12月29日（火）のジャンプ週間（女子 個人 ラージヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
