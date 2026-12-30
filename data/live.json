@@ -1533,53 +1533,53 @@
     "top": [
      {
       "rank": 1,
-      "name": "GRANERUD Halvor Egner",
+      "name": "LINDVIK Marius",
       "nation": "NOR",
-      "total": "1996"
+      "total": "308.4"
      },
      {
       "rank": 2,
-      "name": "IMHOF Remo",
-      "nation": "SUI",
-      "total": "2003"
+      "name": "PREVC Domen",
+      "nation": "SLO",
+      "total": "294.5"
      },
      {
       "rank": 3,
-      "name": "COLBY Jason",
-      "nation": "USA",
-      "total": "2006"
+      "name": "EMBACHER Stephan",
+      "nation": "AUT",
+      "total": "280.0"
      }
     ],
     "jpn": [
      {
-      "rank": 16,
-      "name": "SATO Yukiya",
-      "nation": "JPN",
-      "total": "1995"
-     },
-     {
-      "rank": 34,
-      "name": "NAKAMURA Naoki",
-      "nation": "JPN",
-      "total": "1996"
-     },
-     {
-      "rank": 36,
+      "rank": 5,
       "name": "KOBAYASHI Ryoyu",
       "nation": "JPN",
-      "total": "1996"
+      "total": "277.5"
      },
      {
-      "rank": 45,
-      "name": "NAKAMURA Yuto",
-      "nation": "JPN",
-      "total": "1997"
-     },
-     {
-      "rank": 46,
+      "rank": 8,
       "name": "NIKAIDO Ren",
       "nation": "JPN",
-      "total": "2001"
+      "total": "271.4"
+     },
+     {
+      "rank": 13,
+      "name": "NAKAMURA Naoki",
+      "nation": "JPN",
+      "total": "254.7"
+     },
+     {
+      "rank": 22,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "242.2"
+     },
+     {
+      "rank": 50,
+      "name": "NAKAMURA Yuto",
+      "nation": "JPN",
+      "total": "65.6"
      }
     ],
     "n": 50
@@ -1593,12 +1593,66 @@
    "tz": "Europe/Amsterdam",
    "kind": "Individual Large Hill",
    "gender": "M",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "FIS Four Hills Tournament",
    "nation": "FIS",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "LINDVIK Marius",
+      "nation": "NOR",
+      "total": "308.4"
+     },
+     {
+      "rank": 2,
+      "name": "PREVC Domen",
+      "nation": "SLO",
+      "total": "294.5"
+     },
+     {
+      "rank": 3,
+      "name": "EMBACHER Stephan",
+      "nation": "AUT",
+      "total": "280.0"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 5,
+      "name": "KOBAYASHI Ryoyu",
+      "nation": "JPN",
+      "total": "277.5"
+     },
+     {
+      "rank": 8,
+      "name": "NIKAIDO Ren",
+      "nation": "JPN",
+      "total": "271.4"
+     },
+     {
+      "rank": 13,
+      "name": "NAKAMURA Naoki",
+      "nation": "JPN",
+      "total": "254.7"
+     },
+     {
+      "rank": 22,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "242.2"
+     },
+     {
+      "rank": 50,
+      "name": "NAKAMURA Yuto",
+      "nation": "JPN",
+      "total": "65.6"
+     }
+    ],
+    "n": 50
+   }
   },
   {
    "raceid": "7914",
@@ -2427,37 +2481,37 @@
      "rank": 1,
      "name": "EMBACHER Stephan",
      "nation": "AUT",
-     "points": 666
+     "points": 726
     },
     {
      "rank": 2,
      "name": "LINDVIK Marius",
      "nation": "NOR",
-     "points": 523
+     "points": 623
     },
     {
      "rank": 3,
-     "name": "ORTNER Maximilian",
-     "nation": "AUT",
-     "points": 430
+     "name": "NIKAIDO Ren",
+     "nation": "JPN",
+     "points": 460
     },
     {
      "rank": 4,
-     "name": "NIKAIDO Ren",
-     "nation": "JPN",
-     "points": 428
+     "name": "ORTNER Maximilian",
+     "nation": "AUT",
+     "points": 448
     },
     {
      "rank": 5,
-     "name": "ZIMMERMANN Raffael",
-     "nation": "AUT",
-     "points": 391
+     "name": "KOBAYASHI Ryoyu",
+     "nation": "JPN",
+     "points": 420
     },
     {
      "rank": 6,
-     "name": "KOBAYASHI Ryoyu",
-     "nation": "JPN",
-     "points": 375
+     "name": "ZIMMERMANN Raffael",
+     "nation": "AUT",
+     "points": 404
     },
     {
      "rank": 7,
@@ -2479,38 +2533,38 @@
     },
     {
      "rank": 10,
-     "name": "SUNDAL Kristoffer Eriksen",
-     "nation": "NOR",
-     "points": 288
+     "name": "TSCHOFENIG Daniel",
+     "nation": "AUT",
+     "points": 313
     }
    ],
    "jpn": [
     {
-     "rank": 4,
+     "rank": 3,
      "name": "NIKAIDO Ren",
      "nation": "JPN",
-     "points": 428
+     "points": 460
     },
     {
-     "rank": 6,
+     "rank": 5,
      "name": "KOBAYASHI Ryoyu",
      "nation": "JPN",
-     "points": 375
+     "points": 420
     },
     {
      "rank": 17,
      "name": "NAKAMURA Naoki",
      "nation": "JPN",
-     "points": 183
+     "points": 203
     },
     {
-     "rank": 30,
+     "rank": 28,
      "name": "SATO Yukiya",
      "nation": "JPN",
-     "points": 48
+     "points": 57
     },
     {
-     "rank": 40,
+     "rank": 42,
      "name": "NAKAMURA Yuto",
      "nation": "JPN",
      "points": 11
@@ -2720,7 +2774,11 @@
   {
    "date": "2026-12-29",
    "text": "2026年12月29日（火）のジャンプ週間（女子 個人 ラージヒル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "2026年12月29日（火）のジャンプ週間（男子 個人 ラージヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
