@@ -1727,7 +1727,7 @@
    "raceid": "7833",
    "event": "63031",
    "date": "2026-12-31",
-   "time": "",
+   "time": "14:00",
    "tz": "Europe/Berlin",
    "kind": "Individual Large Hill",
    "gender": "W",
@@ -1742,7 +1742,7 @@
    "raceid": "7835",
    "event": "63031",
    "date": "2027-01-01",
-   "time": "",
+   "time": "16:30",
    "tz": "Europe/Berlin",
    "kind": "Individual Large Hill",
    "gender": "M",
@@ -2780,5 +2780,5 @@
    "text": "2026年12月29日（火）のジャンプ週間（男子 個人 ラージヒル）の結果を載せました。"
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
