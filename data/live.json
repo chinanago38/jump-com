@@ -1790,7 +1790,7 @@
    "raceid": "7835",
    "event": "63031",
    "date": "2027-01-01",
-   "time": "16:30",
+   "time": "15:15",
    "tz": "Europe/Berlin",
    "kind": "Individual Large Hill",
    "gender": "M",
@@ -1803,47 +1803,47 @@
     "top": [
      {
       "rank": 1,
-      "name": "BICKNER Kevin",
-      "nation": "USA",
-      "total": "1996"
+      "name": "DESCHWANDEN Gregor",
+      "nation": "SUI",
+      "total": "151.5"
      },
      {
       "rank": 2,
-      "name": "SUNDAL Kristoffer Eriksen",
-      "nation": "NOR",
-      "total": "2001"
+      "name": "HOERL Jan",
+      "nation": "AUT",
+      "total": "148.8"
      },
      {
       "rank": 3,
-      "name": "AALTO Antti",
-      "nation": "FIN",
-      "total": "1995"
+      "name": "LINDVIK Marius",
+      "nation": "NOR",
+      "total": "147.1"
      }
     ],
     "jpn": [
      {
-      "rank": 18,
-      "name": "SATO Yukiya",
-      "nation": "JPN",
-      "total": "1995"
-     },
-     {
-      "rank": 38,
-      "name": "KOBAYASHI Ryoyu",
-      "nation": "JPN",
-      "total": "1996"
-     },
-     {
-      "rank": 42,
+      "rank": 4,
       "name": "NIKAIDO Ren",
       "nation": "JPN",
-      "total": "2001"
+      "total": "146.8"
      },
      {
-      "rank": 45,
+      "rank": 5,
       "name": "NAKAMURA Naoki",
       "nation": "JPN",
-      "total": "1996"
+      "total": "146.7"
+     },
+     {
+      "rank": 24,
+      "name": "KOBAYASHI Ryoyu",
+      "nation": "JPN",
+      "total": "131.9"
+     },
+     {
+      "rank": 29,
+      "name": "SATO Yukiya",
+      "nation": "JPN",
+      "total": "125.4"
      }
     ],
     "n": 50
@@ -1853,7 +1853,7 @@
    "raceid": "7838",
    "event": "63032",
    "date": "2027-01-02",
-   "time": "",
+   "time": "15:30",
    "tz": "Europe/Vienna",
    "kind": "Individual Large Hill",
    "gender": "W",
@@ -1868,7 +1868,7 @@
    "raceid": "7839",
    "event": "63032",
    "date": "2027-01-03",
-   "time": "",
+   "time": "16:30",
    "tz": "Europe/Vienna",
    "kind": "Individual Large Hill",
    "gender": "M",
@@ -1883,7 +1883,7 @@
    "raceid": "7842",
    "event": "63033",
    "date": "2027-01-05",
-   "time": "",
+   "time": "14:15",
    "tz": "Europe/Vienna",
    "kind": "Individual Large Hill",
    "gender": "W",
@@ -1898,7 +1898,7 @@
    "raceid": "7843",
    "event": "63033",
    "date": "2027-01-06",
-   "time": "",
+   "time": "16:30",
    "tz": "Europe/Vienna",
    "kind": "Individual Large Hill",
    "gender": "M",
@@ -2577,61 +2577,61 @@
      "rank": 1,
      "name": "EMBACHER Stephan",
      "nation": "AUT",
-     "points": 726
+     "points": 771
     },
     {
      "rank": 2,
      "name": "LINDVIK Marius",
      "nation": "NOR",
-     "points": 623
+     "points": 683
     },
     {
      "rank": 3,
      "name": "NIKAIDO Ren",
      "nation": "JPN",
-     "points": 460
+     "points": 510
     },
     {
      "rank": 4,
      "name": "ORTNER Maximilian",
      "nation": "AUT",
-     "points": 448
+     "points": 472
     },
     {
      "rank": 5,
-     "name": "KOBAYASHI Ryoyu",
-     "nation": "JPN",
-     "points": 420
+     "name": "HOERL Jan",
+     "nation": "AUT",
+     "points": 454
     },
     {
      "rank": 6,
-     "name": "ZIMMERMANN Raffael",
-     "nation": "AUT",
-     "points": 404
+     "name": "KOBAYASHI Ryoyu",
+     "nation": "JPN",
+     "points": 427
     },
     {
      "rank": 7,
-     "name": "HOERL Jan",
+     "name": "ZIMMERMANN Raffael",
      "nation": "AUT",
-     "points": 374
+     "points": 415
     },
     {
      "rank": 8,
-     "name": "LANISEK Anze",
-     "nation": "SLO",
-     "points": 325
+     "name": "DESCHWANDEN Gregor",
+     "nation": "SUI",
+     "points": 352
     },
     {
      "rank": 9,
-     "name": "LANGMO Isak Andreas",
-     "nation": "NOR",
-     "points": 320
+     "name": "LANISEK Anze",
+     "nation": "SLO",
+     "points": 343
     },
     {
      "rank": 10,
-     "name": "TSCHOFENIG Daniel",
-     "nation": "AUT",
-     "points": 313
+     "name": "LANGMO Isak Andreas",
+     "nation": "NOR",
+     "points": 320
     }
    ],
    "jpn": [
@@ -2639,28 +2639,28 @@
      "rank": 3,
      "name": "NIKAIDO Ren",
      "nation": "JPN",
-     "points": 460
+     "points": 510
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "KOBAYASHI Ryoyu",
      "nation": "JPN",
-     "points": 420
+     "points": 427
     },
     {
-     "rank": 17,
+     "rank": 16,
      "name": "NAKAMURA Naoki",
      "nation": "JPN",
-     "points": 203
+     "points": 248
     },
     {
-     "rank": 28,
+     "rank": 29,
      "name": "SATO Yukiya",
      "nation": "JPN",
-     "points": 57
+     "points": 59
     },
     {
-     "rank": 42,
+     "rank": 45,
      "name": "NAKAMURA Yuto",
      "nation": "JPN",
      "points": 11
@@ -2884,5 +2884,5 @@
    "text": "2027年1月1日（金）のガルミッシュ＝パルテンキルヒェン（男子 個人 ラージヒル）の結果を載せました。"
   }
  ],
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }
